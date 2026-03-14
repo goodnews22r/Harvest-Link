@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvest Link - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Harvest Link</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="marketplace.html">Marketplace</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="messages.html">Messages</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+            <div id="stats">
+                <p><strong>Total Listings:</strong> <span id="total-listings">0</span></p>
+                <p><strong>Active Listings:</strong> <span id="active-listings">0</span></p>
+                <p><strong>Sold Listings:</strong> <span id="sold-listings">0</span></p>
+                <p><strong>Expired Listings:</strong> <span id="expired-listings">0</span></p>
+                <p><strong>Average Minimum Price:</strong> $<span id="avg-price">0.00</span></p>
+                <p><strong>Total Value:</strong> $<span id="total-value">0.00</span></p>
+                <p><strong>Messages Sent:</strong> <span id="total-messages">0</span></p>
+            </div>
+            <button onclick="clearAllData()">Clear All Data</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

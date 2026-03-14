@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvest Link - From Farm to Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Harvest Link</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="marketplace.html">Marketplace</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>From Farm to Table</h2>
+            <p>Harvest Link connects farmers directly with buyers to reduce food waste and improve access to fresh produce.</p>
+            <p><strong>Problems we solve:</strong></p>
+            <ul>
+                <li>Food waste due to lack of storage</li>
+                <li>Expensive produce in cities</li>
+                <li>Broken supply chains</li>
+            </ul>
+            <div class="farmer-setup">
+                <label for="current-farmer">Farmer Set Your Name: </label>
+                <input type="text" id="current-farmer" placeholder="Enter your name">
+                <button onclick="setFarmerName()">Set Name</button>
+            </div>
+            <div class="buttons">
+                <button onclick="showFarmerForm()">List Harvest (Farmer)</button>
+                <a href="marketplace.html"><button>View Marketplace (Buyer)</button></a>
+                <a href="dashboard.html"><button>Dashboard</button></a>
+            </div>
+        </section>
+
+        <section id="farmer-form" style="display: none;">
+            <h2>List Your Harvest</h2>
+            <form id="harvest-form">
+                <label for="farmer-name">Farmer Name:</label>
+                <input type="text" id="farmer-name" required>
+
+                <label for="crop-name">Crop Name:</label>
+                <input type="text" id="crop-name" required>
+
+                <label for="category">Category:</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Vegetables">Vegetables</option>
+                    <option value="Fruits">Fruits</option>
+                    <option value="Grains">Grains</option>
+                    <option value="Dairy">Dairy</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="quantity">Quantity (kg or bags):</label>
+                <input type="text" id="quantity" required>
+
+                <label for="location">Location:</label>
+                <input type="text" id="location" required>
+
+                <label for="min-price">Minimum Price:</label>
+                <input type="number" id="min-price" step="0.01" required>
+
+                <label for="expiration-date">Expiration Date:</label>
+                <input type="date" id="expiration-date" required>
+
+                <button type="submit">Add Harvest</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

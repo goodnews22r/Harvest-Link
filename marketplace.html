@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvest Link - Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Harvest Link</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="marketplace.html">Marketplace</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="messages.html">Messages</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="marketplace">
+            <h2>Available Produce</h2>
+            <div class="filters">
+                <input type="text" id="search" placeholder="Search crops...">
+                <select id="location-filter">
+                    <option value="">All Locations</option>
+                </select>
+                <select id="category-filter">
+                    <option value="">All Categories</option>
+                    <option value="Vegetables">Vegetables</option>
+                    <option value="Fruits">Fruits</option>
+                    <option value="Grains">Grains</option>
+                    <option value="Dairy">Dairy</option>
+                    <option value="Other">Other</option>
+                </select>
+                <select id="sort-by">
+                    <option value="">Sort By</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="location">Location A-Z</option>
+                    <option value="date">Newest First</option>
+                </select>
+            </div>
+            <p id="listing-count">Total listings: 0</p>
+            <div id="listings"></div>
+        </section>
+    </main>
+
+    <div id="bid-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Place a Bid</h3>
+            <label for="buyer-name">Buyer Name:</label>
+            <input type="text" id="buyer-name" required>
+            <label for="bid-price">Bid Price:</label>
+            <input type="number" id="bid-price" step="0.01" required>
+            <label for="bid-message-text">Message to Farmer:</label>
+            <textarea id="bid-message-text" rows="3" placeholder="Optional message"></textarea>
+            <button id="submit-bid">Submit Bid</button>
+            <p id="bid-message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
